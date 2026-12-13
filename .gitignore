@@ -1,0 +1,22 @@
+# Visual Studio / .NET derleme çıktıları
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.cache
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+publish/
+*.nupkg
+packages/
+
+# Yerel ayarlar / gizli bilgiler (API anahtarı vb. asla yüklenmez)
+appsettings.Local.json
+secrets.json
+*.env
+
+# Çalışma zamanında oluşan geçmiş dosyası
+gecmis.json
