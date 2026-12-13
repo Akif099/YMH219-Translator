@@ -73,6 +73,10 @@ Servis, ağ/JSON hatalarını yakalayıp anlaşılır mesajlı `CeviriHatasi` f�
 
 ![Geçmişten kayıt açma](screenshots/gecmis.png)
 
+**İnternet bağlantısı yokken gösterilen hata mesajı (uygulama kapanmaz)**
+
+![Çevrimdışı hata mesajı](screenshots/cevrimdisi-hata.png)
+
 ## Bilinen Sınırlamalar / Geliştirme Notları
 
 - MyMemory anahtarsız kullanımda tek istekte en fazla **500 bayt** metin kabul eder ve günlük kelime limiti vardır.
